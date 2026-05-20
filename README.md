@@ -339,5 +339,5 @@ Email: zaidahmed78654@gmail.com
 
 ---
 
-**License:** This project was developed as an academic capstone. Contact the author before using it in production or redistributing.
+
 
